@@ -4,19 +4,11 @@ import Button from './Button';
 
 const Footer = () => {
   return (
-    <footer className="bg-dark-primary text-slate-400 pt-16 pb-12 border-t border-white/10 relative overflow-hidden">
-      {/* Giant Background Watermark */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 select-none pointer-events-none">
-        <span className="font-heading text-5xl sm:text-7xl lg:text-8xl font-black text-white/5 block tracking-tight">
-          ASAANTAMEER
-        </span>
-        <div className="dotted-accent text-lg mt-1">••••••••••••••••••••••••••••••••••••••••••••••••</div>
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-xs">
+    <footer className="bg-dark-primary text-slate-400 pt-16 pb-20 border-t border-white/10 relative overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
         {/* Navigation */}
         <div>
-          <h5 className="font-heading text-sm font-bold text-white tracking-wider mb-3">NAVIGATE</h5>
+          <h2 className="font-heading text-sm font-bold text-white tracking-wider mb-3">NAVIGATE</h2>
           <ul className="space-y-1.5 text-slate-400 font-medium">
             <li><a href="#about" className="hover:text-white transition">About</a></li>
             <li><a href="#services" className="hover:text-white transition">Services</a></li>
@@ -30,7 +22,7 @@ const Footer = () => {
 
         {/* Services */}
         <div>
-          <h5 className="font-heading text-sm font-bold text-white tracking-wider mb-3">SERVICES</h5>
+          <h2 className="font-heading text-sm font-bold text-white tracking-wider mb-3">SERVICES</h2>
           <ul className="space-y-1.5 text-slate-400 font-medium">
             <li>Aluminium Windows</li>
             <li>Shower Enclosures</li>
@@ -44,7 +36,7 @@ const Footer = () => {
 
         {/* Areas */}
         <div>
-          <h5 className="font-heading text-sm font-bold text-white tracking-wider mb-3">WHERE WE WORK</h5>
+          <h2 className="font-heading text-sm font-bold text-white tracking-wider mb-3">WHERE WE WORK</h2>
           <ul className="space-y-1.5 text-slate-400 font-medium">
             <li>DHA Lahore (1-9)</li>
             <li>Bahria Town</li>
@@ -58,9 +50,9 @@ const Footer = () => {
 
         {/* Direct Contact */}
         <div>
-          <h5 className="font-heading text-sm font-bold text-white tracking-wider mb-3">CONTACT</h5>
-          <p className="text-slate-300 font-semibold mb-1">{companyInfo.phone}</p>
-          <p className="text-slate-400 mb-1">{companyInfo.email}</p>
+          <h2 className="font-heading text-sm font-bold text-white tracking-wider mb-3">CONTACT</h2>
+          <a className="mb-1 block font-semibold text-slate-300 hover:underline" href={`tel:${companyInfo.phoneInternational}`}>{companyInfo.phone}</a>
+          <a className="mb-1 block break-all hover:underline" href={`mailto:${companyInfo.email}`}>{companyInfo.email}</a>
           <p className="text-slate-400 mb-2">{companyInfo.location}</p>
           
           {/* Social Icons */}

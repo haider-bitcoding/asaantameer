@@ -1,42 +1,36 @@
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
 
-.font-heading {
-  font-family: 'Oswald', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
+@theme {
+  --font-heading: "Oswald", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --color-dark-primary: #081426;
+  --color-dark-surface: #102035;
+  --color-dark-card: #162841;
+  --color-sand: #f8f6f1;
+  --color-brand-orange: #ff9d0a;
+  --color-brand-orange-hover: #ffb43d;
+  --color-brand-ink: #943d0b;
 }
 
-.font-body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+html {
+  scroll-padding-top: 6rem;
 }
 
-.bg-dark-primary { background-color: #0A0E17; }
-.bg-dark-surface { background-color: #121824; }
-.bg-dark-card { background-color: #161F30; }
-.bg-sand { background-color: #F4EFE6; }
-.text-sand { color: #F4EFE6; }
-.bg-contractor-red { background-color: #D9381E; }
-.hover-bg-contractor-red:hover { background-color: #B92D17; }
-.text-contractor-red { color: #D9381E; }
-.border-contractor-red { border-color: #D9381E; }
-
-.dotted-accent {
-  letter-spacing: 0.25em;
-  color: #D9381E;
-  font-weight: 900;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
-@keyframes marquee {
-  0% { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
+:where(a, button, input, select, textarea, main, section):focus-visible {
+  outline: 2px solid #c45c0b;
+  outline-offset: 3px;
 }
 
-.animate-marquee-infinite {
-  display: inline-block;
-  white-space: nowrap;
-  animation: marquee 30s linear infinite;
+.navbar-wordmark {
+  aspect-ratio: 1.85 / 1;
 }
 
-.animate-marquee-infinite:hover {
-  animation-play-state: paused;
+.hero-background {
+  background: radial-gradient(ellipse at 0 0, #20344e, transparent 65%), #081426;
 }

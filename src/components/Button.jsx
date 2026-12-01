@@ -13,11 +13,11 @@ const Button = ({
   const baseClasses = "inline-flex items-center justify-center font-heading tracking-wider font-bold rounded transition shadow-sm cursor-pointer select-none";
   
   const variants = {
-    primary: "bg-contractor-red hover-bg-contractor-red text-white py-3.5 px-6 text-xs uppercase",
-    primaryLarge: "bg-contractor-red hover-bg-contractor-red text-white py-4 px-8 text-sm uppercase shadow-md",
+    primary: "bg-brand-orange hover:bg-brand-orange-hover text-dark-primary py-3.5 px-6 text-sm uppercase",
+    primaryLarge: "bg-brand-orange hover:bg-brand-orange-hover text-dark-primary py-4 px-8 text-sm uppercase shadow-md",
     surface: "bg-dark-surface hover:bg-slate-800 border border-white/20 text-white py-4 px-8 text-sm uppercase",
-    whatsapp: "bg-emerald-600 hover:bg-emerald-700 text-white py-3.5 px-6 text-xs uppercase shadow-sm",
-    call: "bg-dark-surface hover:bg-slate-800 border border-white/20 text-white py-3 px-5 text-xs uppercase"
+    whatsapp: "bg-emerald-700 hover:bg-emerald-800 text-white py-3.5 px-6 text-sm uppercase shadow-sm",
+    call: "bg-dark-surface hover:bg-slate-800 border border-white/20 text-white py-3 px-5 text-sm uppercase"
   };
 
   const selectedClass = `${baseClasses} ${variants[variant] || variants.primary} ${className}`;

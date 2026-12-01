@@ -11,8 +11,8 @@ const HowItWorks = () => {
           <div className="lg:col-span-5">
             <div className="bg-dark-primary p-3 rounded-lg border border-white/10 shadow-2xl">
               <img 
-                src="./images/aluminium-window.webp" 
-                alt="On-site Measurement and Fitting" 
+                loading="lazy" decoding="async" src="./images/aluminium-window.webp"
+                alt="Installed aluminium window"
                 className="w-full h-80 sm:h-96 object-cover rounded"
               />
               <div className="p-3 text-xs text-slate-400">
@@ -23,7 +23,6 @@ const HowItWorks = () => {
 
           {/* Right 5-Step List */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="dotted-accent text-lg">••••••••</div>
             <h2 className="font-heading text-4xl sm:text-5xl font-bold text-white leading-none">
               HOW IT WORKS
             </h2>
@@ -31,10 +30,10 @@ const HowItWorks = () => {
             <div className="space-y-4 pt-2">
               {processSteps.map((p) => (
                 <div key={p.step} className="flex items-start gap-4">
-                  <span className="font-heading text-2xl font-bold text-contractor-red">{p.step}</span>
+                  <span className="font-heading text-2xl font-bold text-brand-orange">{p.step}</span>
                   <div>
-                    <h4 className="font-heading text-lg font-bold text-white">{p.title}</h4>
-                    <p className="text-xs text-slate-400 mt-0.5">{p.desc}</p>
+                    <h3 className="font-heading text-lg font-bold text-white">{p.title}</h3>
+                    <p className="text-base text-slate-300 mt-0.5">{p.desc}</p>
                   </div>
                 </div>
               ))}

@@ -10,10 +10,10 @@ const TalkToFounder = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Founder Image / Avatar */}
             <div className="lg:col-span-4 flex flex-col items-center lg:items-start">
-              <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-lg overflow-hidden border-2 border-contractor-red shadow-lg bg-dark-card flex items-center justify-center">
+              <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-lg overflow-hidden border-2 border-brand-orange shadow-lg bg-dark-card flex items-center justify-center">
                 <img
-                  src="./images/logo.webp"
-                  alt="Akbar Ali - Founder of AsaanTameer"
+                  loading="lazy" decoding="async" src="./images/logo.webp"
+                  alt="AsaanTameer logo"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -29,7 +29,6 @@ const TalkToFounder = () => {
 
             {/* Direct Pitch */}
             <div className="lg:col-span-8 space-y-4">
-              <div className="dotted-accent text-lg">••••••••</div>
               <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
                 TALK TO THE FOUNDER.
               </h2>
@@ -48,7 +47,7 @@ const TalkToFounder = () => {
               </p>
 
               <div className="pt-2 flex flex-wrap items-center gap-4">
-                <Button href={`tel:${companyInfo.phoneRaw}`} variant="primary">
+                <Button href={`tel:${companyInfo.phoneInternational}`} variant="primary">
                   CALL {companyInfo.phone}
                 </Button>
                 <Button

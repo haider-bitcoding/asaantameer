@@ -9,7 +9,6 @@ const AboutSection = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Text Block */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="dotted-accent text-lg">••••••••</div>
             
             <h2 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold leading-none text-slate-900">
               LAHORE BASED.<br />
@@ -28,15 +27,15 @@ const AboutSection = () => {
             {/* Feature Bullets */}
             <div className="space-y-2 py-2 text-sm font-semibold text-slate-800">
               <div className="flex items-center gap-2">
-                <span className="text-contractor-red font-bold">✔</span>
+                <span className="text-brand-ink font-bold">✔</span>
                 <span>10+ years average worker trade experience</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="text-contractor-red font-bold">✔</span>
+                <span className="text-brand-ink font-bold">✔</span>
                 <span>Residential villas and commercial fit-outs</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="text-contractor-red font-bold">✔</span>
+                <span className="text-brand-ink font-bold">✔</span>
                 <span>Small single-trade jobs welcome</span>
               </div>
             </div>
@@ -57,13 +56,13 @@ const AboutSection = () => {
           <div className="lg:col-span-5">
             <div className="bg-white p-3 rounded-lg shadow-xl border border-stone-200">
               <img 
-                src="./images/balconies.webp" 
+                loading="lazy" decoding="async" src="./images/balconies.webp"
                 alt="AsaanTameer Completed Balcony Glass in Lahore" 
                 className="w-full h-80 sm:h-96 object-cover rounded"
               />
               <div className="pt-3 px-2 flex justify-between items-center text-xs text-slate-600 font-medium">
                 <span>Completed Glass & Balcony Fitting</span>
-                <span className="text-contractor-red font-bold">Lahore</span>
+                <span className="text-brand-ink font-bold">Lahore</span>
               </div>
             </div>
           </div>

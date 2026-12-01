@@ -1,6 +1,5 @@
-import React from 'react';
+import { useState } from 'react';
 import Navbar from './components/Navbar';
-import RedBanner from './components/RedBanner';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
 
@@ -16,21 +15,23 @@ import FaqSection from './sections/FaqSection';
 import ContactSection from './sections/ContactSection';
 
 function App() {
+  const [service, setService] = useState('');
+
   return (
-    <div className="bg-dark-primary text-slate-300 font-body antialiased selection:bg-red-700 selection:text-white min-h-screen">
+    <div className="bg-dark-primary text-slate-300 font-body antialiased selection:bg-brand-orange selection:text-dark-primary min-h-screen">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:p-3 focus:text-slate-900">Skip to content</a>
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <HeroSection />
-        <RedBanner />
-        <AboutSection />
-        <TalkToFounder />
-        <ServicesSection />
-        <HowItWorks />
+        <ServicesSection onSelectService={setService} />
         <RecentWork />
+        <AboutSection />
+        <HowItWorks />
+        <TalkToFounder />
         <ReviewsSection />
         <WhereWeWork />
         <FaqSection />
-        <ContactSection />
+        <ContactSection service={service} onSelectService={setService} />
       </main>
       <Footer />
       <FloatingWhatsApp />
